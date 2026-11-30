@@ -14,6 +14,7 @@ from app.repositories.tarefa import (
     PaginaDeTarefas,
     TarefaRepositorio,
 )
+from app.repositories.token_redefinicao import TokenRedefinicaoRepositorio
 from app.repositories.usuario import UsuarioRepositorio
  
 __all__ = [
@@ -21,6 +22,7 @@ __all__ = [
     "PaginaDeTarefas",
     "RepositorioBase",
     "TarefaRepositorio",
+    "TokenRedefinicaoRepositorio",
     "UsuarioRepositorio",
 ]
  
