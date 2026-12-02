@@ -1,0 +1,40 @@
+:root{
+    --background: #f5f0e6; /*Fundo principal da aplicação*/
+    --surface: #efe8de; /*Cards, painéis e áreas de conteúdo*/
+    --surface-raised: #c597c9; /*Modais, dropdowns e elementos elevados*/
+    --on-surface: #070707; /*Títulos e textos principais*/
+    --on-surface-muted: #645c5c; /*Descrições e informações secundárias*/
+    --outline: #4f4853; /*Bordas e divisores*/
+
+/* --- Cores de marca ("primitivas") -----------------------------------------*/
+    --primary: #ad15e9; /* ação principal (ex.: "Adicionar à Estante") */
+    --primary-pressed: #682291; /* mesma cor, mais escura - estado pressionado/hover */
+    --on-primary: var(--on-surface); 
+    --secondary: #b77aca; /*ações sociais (ex.: "Seguir") */
+    --secondary-pressed: #945cb4;
+    --on-secondary: var(--on-surface); 
+    --accent: #ca2aeb; /*destaque (ex.: badge "Recomendado") */
+    --on-accent: #999999;
+    --success: #124670; /* mesmo valor de --secondary: sucesso comunicado com a mesma cor "positiva" */
+    --on-success: var(--on-surface);
+    --warning: #000000; /* mesmo valor de --accent */
+    --on-warning: rgb(193, 20, 20);
+    --danger: #8a84ac; /* erro / ação destrutiva */
+    --on-danger: var(--on-surface); 
+/* --- Tokens semânticos ----------------------------------------------------*/
+    --text-heading: var(--on-surface);
+    --text-body: var(--on-surface);
+    --text-muted: var(--on-surface-muted);
+    --text-inverse: var(--surface-raised); /* texto claro, para usar sobre um fundo escuro (se existir) */
+    --text-link: var(--primary-pressed);
+    --text-link-hover: var(--primary);
+    --surface-page: var(--background);
+    --surface-card: var(--surface);
+    --surface-sunken: var(--background); /* área "afundada" visualmente (ex.: trilho de um input) */
+    --border-subtitle: var(--outline);
+    --border-default: var(--outline);
+    --accent-primary: var(--primary);
+    --accent-primary-hover: var(--primary-pressed);
+    --accent-secondary: var(--secondary);
+    --focus-ring: var(--primary) /*contorno de foco de teclado - acessibilidade*/
+}

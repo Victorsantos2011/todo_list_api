@@ -1,0 +1,32 @@
+@import "@fontsource/nunito-sans/400.css";
+@import "@fontsource/nunito-sans/600.css";
+@import "@fontsource/nunito-sans/700.css";
+@import "@fontsource/nunito-sans/400-italic.css";
+
+@import "@fontsource/fredoka/600.css";
+
+@import "@fontsource/open-sans/600.css";
+@import "@fontsource/open-sans/600-italic.css";
+
+:root{
+    --font-display: 'open-sans', ui-rounded, system-ui, sans-serif;
+    --font-display_1: 'open-sans', ui-rounded, system-ui, sans-serif;
+    --font-body: 'nunito-Sans', ui-sans-serif;
+
+    --text-xs:0.75rem;
+    --text-sm:0.85rem;
+    --text-base:1rem;
+    --text-md:1.125rem;
+    --text-lg:1.375rem;
+    --text-1xl:1.75rem;
+    --text-2xl:2.25rem;
+    --text-3xl:3rem;
+
+    --leading-tight:1.2;
+    --leading-normal:1.5;
+    --leading-relaxed:1.65;
+    --weight-regular:400;
+    --weight-medium:500;
+    --weight-semibold:600;
+    --weight-bold:700;
+}
